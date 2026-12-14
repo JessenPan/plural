@@ -5,11 +5,11 @@
 - 更新日期为 2026-12-14（Asia/Shanghai）
 - 当前级别为 Level 0 · 诊断定位。全程 Level 0–8，共 9 级
 - 当前任务为 Mission 1 · 从场景到句子
-- Mode 为 Setting。当前为课程覆盖讨论，未打开学习会话
-- 已完成有效会话 0 次。最近结算会话无。会话时间、线程 ID 和标题均待首次启动记录
+- Mode 为 Inactive。S1 已结束，未发生有效学习互动
+- 已完成有效会话 0 次。最近会话为 S1，开始时间为 2026-12-14 18:10:46（Asia/Shanghai），结束时间为 2026-12-14 20:54:41（Asia/Shanghai），线程 ID 和标题未知。最近结算会话无
 - 累计 0 XP。本次未结算 0 XP。小测与晋级奖励均未发放
-- 最后安全断点为初始化完成，尚未出题
-- 未答题无。暂存答案无。下一步为首次启动时打开 S1，取 [D01](DIAGNOSTIC.md) 英文题干
+- 最后安全断点为 S1 结束后保留的 D01，等待回答
+- 未答题为 D01。暂存答案无。下一步为评估 D01 的实际回答
 - 诊断已处理 0/12。尚未定位，不满足晋级条件
 
 ## 学习设置
@@ -18,7 +18,22 @@ The learner's first language is Mandarin. English is the default language, using
 
 ## 诊断与当前会话
 
-尚无作答。每题保存题号、目标、原答、是否独立、判断和当题 XP。未答原题及语境放在当前状态，已关闭会话的摘要进日志。
+最近会话为 S1，状态为 closed_without_interaction。D01 已发送，尚未作答。下次开始学习时继续 S1，不创建新会话。
+
+### 最近结束记录
+
+- 2026-12-14 20:54:41（Asia/Shanghai）：收到“end the study”。S1 在没有学习互动的情况下结束，不计入有效会话，不增加 XP，不追加学习日志。
+
+### 未答 checkpoint
+
+- 题号：D01
+- 目标：N12 · 初次提及的单数可数名词
+- 原始题干：You found exactly one wallet on an empty bench. This is the first time you mention it. What would you text a friend? Use the word “wallet” in one full sentence.
+- 语境：在空长椅上找到恰好一个钱包，第一次提到它
+- 答案格式：用 wallet 写一个完整句子
+- 选项：无
+
+每题保存题号、目标、原答、是否独立、判断和当题 XP。未答原题及语境放在当前状态，已关闭会话的摘要进日志。
 
 | 会话与题号 | 目标和语境 | 原答 | 提示与结果 | XP 和下一步 |
 | --- | --- | --- | --- | --- |
