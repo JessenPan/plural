@@ -14,7 +14,7 @@
 
 ## 学习设置
 
-普通话母语。默认简单英语，按需中文解释。每次一题，简短直接反馈，同级仍有任务时自动继续。常规会话 10–15 分钟。首轮先诊断。无个人弱项假设。
+The learner's first language is Mandarin. English is the default language, using simple English for instruction and practice. Use Chinese only when explicitly requested for an explanation or translation. Ask one question at a time with brief, direct feedback, and continue automatically while suitable work remains at the same level. A regular session lasts 10–15 minutes. Begin with diagnosis. Do not assume personal weaknesses.
 
 ## 诊断与当前会话
 
