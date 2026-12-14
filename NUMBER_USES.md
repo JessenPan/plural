@@ -1,0 +1,72 @@
+# 从中文意图到英文表达
+
+这份表用来选题和纠错。表中的成对答案供导师备课。出题时只展示当前情境，独立测验须换词或换事实。
+
+## 先找断点
+
+| 学习者写出 | 先判断哪里出了问题 | 下一步只改一个条件 |
+| --- | --- | --- |
+| I bought book. | 场景是否已经确定买了几本？ | 如果只买一本且初次提及，示范 I bought a book. 如果数量未知，先澄清 |
+| three book | 已表达数量，漏了普通名词的复数标记 | 换成 several，观察是否保留 books |
+| two sheeps | 把常规词尾推广到了同形词 | 让学习者从 two sheep 改回 one sheep，并在另一个场景选谓语 |
+| two advices | 把“条”对应成了直接数 advice | 保持词义，用 two pieces of advice。若表达的是建议方案，two suggestions 也可 |
+| These machine works. | 指示词已经表示多个，名词和谓语仍是单数 | 先确定场景，再整句改为 These machines work. |
+| The list of names are ready. | 被离动词近的名词吸引 | 只改 names 的内容或数量，观察 list 仍是一个 |
+| I saw the deer. 所以一定有好几只 | 把可能推断当成已知事实 | 让上下文分别接 It ran away. 和 They ran away. 明确代词只回指鹿 |
+
+每次只标有证据的环节。看到 three book 不能直接断言学习者不理解“多个”。若只在写作中漏写，安排无提示产出，避免再做整轮选择题。
+
+## 最小对照与下一次迁移
+
+| 目标 | 一次只改变的事实 | 示范 | 下一次换到的场景 |
+| --- | --- | --- | --- |
+| N11–N14 | 同类、某一个、眼前那几个 | Bikes are useful. / I need a bike. / Those bikes are mine. | 一般规律与眼前几台打印机 |
+| N15–N16 | 一盏灯换成两盏，时态不变 | This lamp works. Does it flash? / These lamps work. Do they flash? | 传感器不响。用否定句，再加回指 |
+| N21–N22 | 末尾的字母相似，变化不同 | toy → toys，story → stories，roof → roofs，leaf → leaves | 换成 day、family、photo、potato |
+| N23 | 看词干末音 | /s z ʃ ʒ tʃ dʒ/ 后加 /ɪz/，如 watches。其余清辅音后 /s/，如 cups。元音和其余浊辅音后 /z/，如 toys、beds | 用 cakes、pages、rooms。字母 e 不一定发音 |
+| N24–N26 | 分别改变拥有者和物品数量 | the child's room / the children's room / the children's rooms | 两个学生共用一个柜子，再改成一人一个 |
+| N31–N33 | 中文都有量词，英语选择不同 | 两张桌子 → two tables。两件家具 → two pieces of furniture。两箱家具 → two boxes of furniture | 先报设备件数，再报包装箱数，两者不能互换 |
+| N34 | 剩的量相同，说话人评价不同 | We have a few minutes. / We have very few minutes left. 对照 a little time / little time | 给车站候车情境，分别表达“还有一点”和“几乎没有” |
+| N35–N36 | 同一个词切换意义 | We need paper. / I bought a paper to read. / I have teaching experience. / I wrote about two experiences abroad. | 饮料与点单份数，时间与发生次数 |
+| N41–N46 | 只改变数量证据 | 见下表 | 从动物园换到机场、节目单或物种调查 |
+| N51–N54 | 一件物品、两件物品或一类物品 | My glasses are here. / One pair is missing. / Two pairs are missing. / Two glasses of water are ready. | 把同一清单按物品、按套数各报一次 |
+| N55–N56 | 每一位与全体 | Each guest has a ticket. / Both guests have tickets. / Someone is waiting. They have a ticket. | 一位未具名的申请人和全部申请人。they 本身不能保证多人 |
+| N61–N62 | 主语和修饰成分反向变化 | A box of pens is missing. / Two boxes of paper are missing. / One of the boxes is open. | 分别只换容器、内容、抽中的数量 |
+| N63–N64 | 一起做与顺带提及 | Ben and his friends are here. / Ben, along with his friends, is here. | 从同行者改成两个候选者，用清晰的并列或分句改写 |
+| N65–N66 | 两个谓语各找自己的主语 | The jars that hold the rice are clean. / Half of the rice is gone. / Half of the jars are empty. | 对照 No jars are left. / None of the jars are left. 关键信息是一个也没剩。none of + 复数名词时允许合适的单复数谓语 |
+| N71–N72 | 个体在变化还是数值在变化 | A number of shops are closing. / The number of shops is falling. / Fifty dollars is enough. | 写出 zero dollars、one dollar、1.5 dollars，再把整笔金额放到句首判断谓语 |
+| N73–N74 | 修饰语和中心词，整体和成员 | two three-day trips / six days。The committee has issued its report. / The committee are taking their seats.（英式成员视角） | 面向美式读者可明确写 The committee members are taking their seats. |
+| N75–N76 | 分析项目数和文体约定 | One analysis is ready. / Two analyses are ready. / The data show … / The data shows … | 指定期刊采用复数，或公司把 data 作为集合量。未指定时接受上下文一致的两者 |
+| N81–N86 | 信息不变，受众或体裁变了 | 从现场口头交接改成面向客户的短说明 | 隔次换行业，撤掉语法标签、选项和示范句 |
+
+## 单复数同形的证据阶梯
+
+**核心区别**　同形可数名词有单数和复数两种语法用法，表面拼写相同。不可数义通常不能直接用基数词数个体。固定复数名词即使指一件物品，也可能要求复数谓语。
+
+| 所给信息 | 合理结论 | 不能多推一步的地方 |
+| --- | --- | --- |
+| Four sheep escaped. | 四只。数词直接给出数量 | 不能由此断定所有动物名词同形 |
+| Those aircraft landed. | 多架。those 排除了单数 | 无法给出具体架数 |
+| The species is rare. | 一个物种。is 给出单数 | 物种内可能有很多个体 |
+| The series have ended. | 多个系列。have 表明复数 | 一个系列有多集也可以说 The series has ended. |
+| We watched the deer. It crossed the road. | 若 it 唯一回指所观察的鹿，支持单数解读 | 若有多个可能的先行词，先澄清 |
+| The sheep moved. | 不确定。the 和 moved 均不区分数量 | 不靠常识猜羊通常成群 |
+| I ordered fish. | 通常说所点食物，未指定几条鱼 | 不把不可数的食物义判作同形复数 |
+| The scissors are clean. | 语法复数 | 无法仅从 are 得知有几把。要看 pair 或其他上下文 |
+
+出题时交替进行两个方向。读句子时要求指出最少的有效线索。写句子时给事实，让学习者使读者看得出数量。不要把“有多只”误判成“正好两只”。
+
+## 一次完整的练习示范
+
+以下是导师示例，不写入个人记录。实际授课每轮只问一个问题。
+
+1. 情境为仓库到货。先问 “The boxes are here.” Which word shows that the writer means more than one box? 接受 boxes 或 are。
+2. 改为 “The aircraft arrived.” Can you tell how many arrived? 接受无法确定并说明原因。只选对答案记识别，主动指出线索才能记解释。
+3. 如回答 “one, because there is no s”，简短反馈 “We can't tell. One aircraft and several aircraft have the same form.” 用一个新场景修复，不让学习者照抄示范。
+4. 到期后换成自然纪录片的系列排期，让学习者用自己的句子说明两套节目都已完结。若只写 Both shows have ended.，表达自然，记实际体现的能力，另测 series。
+
+## 可直接使用的阅读材料 · Level 4
+
+> A camera beside the lake recorded a deer just before dawn. At noon, a visitor sent us a photo from the north gate. The deer in that photo were standing beside a fence. We cannot tell whether the first animal was among them. Later, a farmer called about the sheep near the old barn. The sheep had moved before our team arrived. The farmer promised to send a clearer picture tomorrow. For now, we have left the sheep count blank in our report.
+
+按轮次取用。先引用 “The deer in that photo were standing beside a fence.” 问哪个词支持复数。下一轮引用 “The sheep had moved before our team arrived.” 问能否确认羊的数量。最后单独给出新事实“农场主确认只有一只羊”，要求改写一句让读者知道是单数。were 只说明多只，had moved 不标数，写作允许 one sheep 或清楚的单数谓语。材料已被提前看过时，换新材料再作独立考核。
