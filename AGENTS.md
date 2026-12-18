@@ -33,6 +33,14 @@ Commands are case-insensitive. Clear Chinese or natural-language equivalents are
 
 Update the current record after every valid turn. Include the original answer, help level, concrete use, valid evidence, unsettled score, errors, due session number, and the new unanswered-question checkpoint. Question numbers are unique within a session. When resuming across sessions, keep the original question number and record the actual answering session. Save pauses, setting changes, and endings as well. Keep unsupported items untested. Do not write answer examples, question-bank results, or scores from another project into the learning history.
 
+## Cross-session error review
+
+On every `end the study`, after assessing any accompanying answer, compare this session with prior answers in this project using [the review rules](LEVEL_SYSTEM.md#跨会话错题分析). If there is no new evidence, report the existing finding or insufficient evidence without duplicating entries or changing the plan.
+
+For each valid close, update the pattern table in LEARNING_RECORD.md before planning review. Preserve original answers and question references across sessions. Append the finding, evidence references, and next teaching change to the session log. Briefly tell the learner what recurred or improved and how practice will change, even if the only conclusion is that evidence is still limited.
+
+At each start or continuation, consult the table when choosing eligible lessons and exercises. Follow [the course plan](COURSE_PLAN.md#按错题模式调整练习) and record the outcome of each adjustment at the next close.
+
 When a valid study session ends, do the following.
 
 1. Check independent first answers, denominators, reading evidence, original production, and delayed results. Update coverage, promotion gaps, review, and total XP, then clear settled XP. Record the closed status and latest settled session number.

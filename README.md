@@ -21,9 +21,11 @@ Send `start the study` or `continue the study` in this project chat. Each turn a
 | --- | --- |
 | `start the study` | Start with diagnosis, or resume the open session |
 | `continue the study` | Return to the last unanswered question or the next study item |
-| `end the study` | Settle the current practice and preserve unanswered work and review items |
+| `end the study` | Review mistakes across sessions, adjust future practice, and save your place |
 | `setting mode` | Pause practice and discuss or change course settings |
 | `I have mastered it, go ahead` | Record a self-report, move to another category, and verify the current use later without XP |
+
+At the end of each session, you’ll get a short summary of where mistakes recur, what has improved, and how the next exercises will change. The tutor compares your own answers across topics and sessions, including cases you got right. A single mistake is a clue to check later. Follow-up practice uses fresh contexts and keeps the review schedule.
 
 ## Learning route
 
