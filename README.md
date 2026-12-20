@@ -6,7 +6,7 @@ Practice how to express quantity in English through conversation. The goal is to
 
 If you and your friend both know which sheep you mean, you can say **The sheep is under the tree.** If you mean several sheep, use **The sheep are under the tree.** In **I saw the sheep**, the sentence alone does not tell us whether there was one sheep or more than one.
 
-Mandarin can express quantity with number words, classifiers, the Mandarin plural suffix men, and context. The noun itself usually does not change form. English sometimes marks number on the noun and sometimes places the clue elsewhere. Each exercise follows four steps.
+Mandarin can express quantity with number words, classifiers, the Mandarin plural suffix men, and context. The noun itself usually does not change form. English sometimes marks number on the noun and sometimes places the clue elsewhere. The course uses these differences to choose helpful contrasts without assuming a personal weakness. Each exercise follows four steps.
 
 1. **Read the situation.** Does it refer to one, more than one, a kind in general, or an unstated number?
 2. **Find the unit.** Count chairs directly in “two chairs”, but count pieces of furniture in “two pieces of furniture”.
@@ -15,7 +15,7 @@ Mandarin can express quantity with number words, classifiers, the Mandarin plura
 
 ## How to start
 
-Send `start the study` or `continue the study` in this project chat. Each turn asks one question and usually takes 10–15 minutes. You can stop at any time. Study uses clear, simple English by default. You can ask for a Chinese explanation when needed.
+Send `start the study` or `continue the study` in this project chat. Each turn asks one question. A session usually takes 10–15 minutes. You can stop at any time. Study uses clear, simple English by default. When an answer may reflect a Mandarin-English difference, the feedback may include a short Chinese comparison, an English contrast, and a fresh repair question.
 
 | You say | What happens |
 | --- | --- |
@@ -23,7 +23,7 @@ Send `start the study` or `continue the study` in this project chat. Each turn a
 | `continue the study` | Return to the last unanswered question or the next study item |
 | `end the study` | Review mistakes across sessions, adjust future practice, and save your place |
 | `setting mode` | Pause practice and discuss or change course settings |
-| `I have mastered it, go ahead` | Record a self-report, move to another category, and verify the current use later without XP |
+| `I understand this, go ahead this time` or `I have mastered it, go ahead` | When you use either phrase or a clear equivalent to answer a Study question, it counts as correct for that task. You get the usual XP and progress credit, and the next review stays scheduled. |
 
 At the end of each session, you’ll get a short summary of where mistakes recur, what has improved, and how the next exercises will change. The tutor compares your own answers across topics and sessions, including cases you got right. A single mistake is a clue to check later. Follow-up practice uses fresh contexts and keeps the review schedule.
 
@@ -41,11 +41,13 @@ At the end of each session, you’ll get a short summary of where mistakes recur
 | 7 | How do reports, announcements, and speech differ? | a number of / the number of, team, data |
 | 8 | Can you read, edit, and write accurately without a visible target? | handover notes, data briefings, and cumulative review |
 
-Levels 1–8 include short tasks, mixed mini-tests, and promotion checks. A familiar use can move to a quick verification. A difficult use receives a focused repair. XP records practice results, while promotion depends on independent performance and delayed review.
+Levels 1–8 include short tasks, mixed mini-tests, and promotion checks. A familiar use can move to a quick verification. A difficult use receives a focused repair. For Levels 1–7, finish the core work and pass the independent assessment to become `promotion_ready` and advance immediately. Later spaced retrieval stays in the queue as `durability_pending`, so same-day progress does not replace future review. You can use `start the study` again that day and pass multiple levels in one day.
+
+Reviews keep their original session numbers for history, while `due_date` is the scheduling authority. A review item is completed at most once per local date. Resuming an open session keeps the same number. A missed review leads to focused practice without losing a level. Graduation at Level 8 requires two successful delayed retrievals in new contexts on different due dates across all 48 items. After graduation, only due or overdue maintenance reviews are sent.
 
 ## Learning progress
 
-2026-12-14 · Level 0 · Mission 1 · Diagnosis not started. 0 completed study sessions and 0 XP. No personal ability conclusions yet.
+2026-12-20 · Level 0 · Mission 1 · Setting mode. S1 closed without interaction, D01 remains unanswered, 0 completed study sessions, and 0 XP. Mandarin-background contrastive teaching is enabled. No personal ability conclusions yet.
 
 ## Project navigation
 

@@ -44,6 +44,13 @@
 
 - **G10**　[The Chicago Manual of Style · Plurals](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Plurals/faq0016.html) 与 Cambridge · [No, none and none of](https://dictionary.cambridge.org/grammar/british-grammar/no-none-)。N72 练习零和小数后面的计量名词，N66 比较 no 与 none of。数量短语内部的名词形式和整笔金额作主语时的谓语分别判断。
 
+## 间隔提取与准出设计
+
+- **R4**　Karpicke 与 Roediger，*Science* 319，966–968（2008），[Repeated Retrieval During Learning Is the Key to Long-Term Retention](https://doi.org/10.1126/science.1152408)。一次答对后停止测试不能证明长期保持，继续进行 retrieval practice 对延迟回忆更有利。本项目因此把独立首答和后续延迟提取分开记录。
+- **R5**　Rawson 与 Dunlosky，*Journal of Experimental Psychology: General* 140，283–302（2011），[Optimizing Schedules of Retrieval Practice for Durable and Efficient Learning](https://doi.org/10.1037/a0023956)。研究比较了初始正确回忆和后续 spaced relearning。它支持“初始成功后仍需跨间隔再提取”，但没有证明所有课程都必须使用固定次数或固定天数。本项目采用“初始独立成功加两个后续延迟点”作为运营门槛，并保留调整空间。
+- **R6**　Butler，*Journal of Experimental Psychology: Learning, Memory, and Cognition* 36，1118–1133（2010），[Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying](https://doi.org/10.1037/a0019902)。重复测试比重复学习更有利于迁移到新问题和新情境。本项目把改变语境或混合任务列为准出中的迁移门。
+- **R7**　Roediger 与 Butler，*Trends in Cognitive Sciences* 15，20–27（2011），[The Critical Role of Retrieval Practice in Long-Term Retention](https://doi.org/10.1016/j.tics.2010.09.003)。综述支持 retrieval practice、反馈、重复和 spacing 的组合。本项目将题量、比例、错误次数和 `1/3/7/14/30` 天间隔标为课程运营参数，而不是普适规律。
+
 ## 使用边界
 
 有争议的答案先查完整词义、语境和目标地区。英式群体名词的两种视角参见 G6，美式编辑默认参见 A3。不能凭一个词尾、一个孤立例句或偏好的写法判错。新增例外时先记录出处、义项和限制，再放进相应练习。清单覆盖本课明确列出的用法，未对英语全部词汇量、语料占比或 CEFR 等级作等值承诺。

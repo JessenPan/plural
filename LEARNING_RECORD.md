@@ -2,7 +2,7 @@
 
 ## 当前状态
 
-- 更新日期为 2026-12-18（Asia/Shanghai）
+- 更新日期为 2026-12-20（Asia/Shanghai）
 - 当前级别为 Level 0 · 诊断定位。全程 Level 0–8，共 9 级
 - 当前任务为 Mission 1 · 从场景到句子
 - Mode 为 Setting。S1 已结束，未发生有效学习互动
@@ -14,7 +14,15 @@
 
 ## 学习设置
 
-The learner's first language is Mandarin. English is the default language, using simple English for instruction and practice. Use Chinese only when explicitly requested for an explanation or translation. Ask one question at a time with brief, direct feedback, and continue automatically while suitable work remains at the same level. A regular session lasts 10–15 minutes. Begin with diagnosis. Do not assume personal weaknesses.
+2026-12-19 在 Setting 中启用[晋级与间隔复习分开执行](LEVEL_SYSTEM.md#晋级与间隔复习)。Level 1–7 达到本级准出门槛后标记为 `promotion_ready`，可以当天连续晋级。已通过用法保留为 `durability_pending` 并按 Asia/Shanghai 自然日期进行 spaced review，毕业核齐延迟证据。保留 S1 的 D01，未发生学习互动。
+
+2026-12-19 在 Setting 中启用[声明答对规则](LEVEL_SYSTEM.md#证据怎样记)。两种口令及明确同义表达在 Study 回答当前题时按同题答对处理，保留后续复习。此次设置未作答。
+
+2026-12-19 在 Setting 中启用[日期型复习与同日去重](LEVEL_SYSTEM.md#间隔和防重复)。`due_date` 为排程权威字段，同一条复习在同一自然日最多进行一次正式 spaced review。即时修复不增加延迟事件，复习错误只缩短该用法间隔，不降低等级。
+
+2026-12-20 在 Setting 中启用[普通话背景对比教学](LEVEL_SYSTEM.md#普通话背景与错误解释)。课程仍以简单英语授课，在当前答案显示出可能的汉语迁移时，反馈可加入简短中文对比、英文最小对照和换语境修复题。语言迁移只作为待验证假设，不改变评分、晋级、复习日期或既有证据。此次设置未作答。
+
+The learner's first language is Mandarin. English is the default language, using simple English for instruction and practice. Use a brief Chinese contrast when the current answer provides evidence of a Mandarin-English difference, and return to English practice. Ask one question at a time with brief, direct feedback, and continue automatically while suitable work remains at the same level. A regular session lasts 10–15 minutes. Begin with diagnosis. Do not assume personal weaknesses.
 
 ## 诊断与当前会话
 
@@ -56,21 +64,21 @@ The learner's first language is Mandarin. English is the default language, using
 
 ## 用法证据与晋级
 
-| ID 和具体义项 | 接触 | 识别或改错 | 意义与对照 | 独立产出 | 延迟与新语境 | 尚缺 |
-| --- | --- | --- | --- | --- | --- | --- |
+| ID 和具体义项 | 接触 | 识别或改错 | 意义与对照 | 独立产出 | 延迟与新语境 | 状态 | 考核缺口 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
-识别与改错、产出均未测。正确解释 0 组。阅读和独立写作均无。反复错误无。自报掌握无。Level 4 专项按[核查表](LEVEL_SYSTEM.md#同形词专项核查)逐条留证，不能把课程文件中的示例记作完成。
+识别与改错、产出均未测。正确解释 0 组。阅读和独立写作均无。反复错误无。声明答对无。当前没有 `promotion_ready` 或 `durability_pending` 用法。Level 4 专项按[核查表](LEVEL_SYSTEM.md#同形词专项核查)逐条留证，不能把课程文件中的示例记作完成。
 
 ## 跨会话错题模式与课程调整
 
 2026-12-18 启用每次结束学习时的[跨会话分析](LEVEL_SYSTEM.md#跨会话错题分析)。目前没有实际作答，证据不足，保持原诊断安排。
 
-| 模式与触发条件 | 用法、作答会话及原题号、原答 | 独立错题数/可比首答数与反例 | 状态及上次调整效果 | 教学调整、练习与验证标准 | 到期会话 |
+| 模式与触发条件 | 用法、作答会话及原题号、原答 | 独立错题数/可比首答数与反例 | 状态及上次调整效果 | 教学调整、练习与验证标准 | 到期日期 |
 | --- | --- | --- | --- | --- | --- |
 
 ## 复习队列
 
 当前为空，无到期任务。
 
-| ID 与具体用法 | 原会话和题号 | 原因与帮助程度 | 间隔 | 到期会话 | 待测方式 | 结果 |
-| --- | --- | --- | --- | --- | --- | --- |
+| ID 与具体用法 | 原会话和题号 | 原因与帮助程度 | 状态 | 上次复习日期 | 间隔天数 | 到期日期 | 待测方式 | 结果 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
