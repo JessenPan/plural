@@ -13,9 +13,11 @@ Mandarin can express quantity with number words, classifiers, the Mandarin plura
 3. **Choose the form.** Match the determiner and noun, such as this child, these children, and these sheep.
 4. **Read the full sentence.** Compare **This machine works. It is quiet.** with **These machines work. They are quiet.** Check the verb and pronoun.
 
+Level 1 also covers rules such as **Visitors may not bring drinks inside.** Even one drink falls under this rule. A plural without a number can also describe a single event, as in **We welcomed visitors yesterday.** Level 3 covers **benefit**, **a benefit** and **benefits**. Level 8 separates expected benefits from confirmed results. Level 3 compares **drinks**, **water** and **bottles of water**. In Level 8, you separate what a rule covers from what actually happened.
+
 ## How to start
 
-Send `start the study` or `continue the study` in this project chat. Each turn asks one question. A session usually takes 10–15 minutes. You can stop at any time. Study uses clear, simple English by default. When an answer may reflect a Mandarin-English difference, the feedback may include a short Chinese comparison, an English contrast, and a fresh repair question.
+Send `start the study` or `continue the study` in this project chat. Each turn asks one question. A session usually takes 10–15 minutes. You can stop at any time. In Study, explain everything in simple English, even after a mistake or “I don't know.” When relevant, compare how Mandarin and English express the same idea, using English throughout.
 
 | You say | What happens |
 | --- | --- |
@@ -47,7 +49,7 @@ Reviews keep their original session numbers for history, while `due_date` is the
 
 ## Learning progress
 
-2026-12-20 · Level 0 · Mission 1 · Setting mode. S1 closed without interaction, D01 remains unanswered, 0 completed study sessions, and 0 XP. Mandarin-background contrastive teaching is enabled. No personal ability conclusions yet.
+2026-12-22 · Level 0 · Mission 1 · Setting mode. S1 closed without interaction, D01 remains unanswered, 0 completed study sessions, and 0 XP. Mandarin-background contrastive teaching is enabled. No personal ability conclusions yet.
 
 ## Project navigation
 

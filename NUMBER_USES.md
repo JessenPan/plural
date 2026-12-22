@@ -39,6 +39,41 @@
 | N75–N76 | 分析项目数和文体约定 | One analysis is ready. / Two analyses are ready. / The data show … / The data shows … | 指定期刊采用复数，或公司把 data 作为集合量。未指定时接受上下文一致的两者 |
 | N81–N86 | 信息不变，受众或体裁变了 | 从现场口头交接改成面向客户的短说明 | 隔次换行业，撤掉语法标签、选项和示范句 |
 
+## N36 · 同一种好处，怎样说
+
+中文“有好处”可以不交代是否逐项看。先固定事实，再换表达角度。导师分轮使用，Study 时只用简单英语。
+
+| 说话目的 | 导师示范 | 判断依据 |
+| --- | --- | --- |
+| 评价整体帮助 | Users should derive tangible benefit from the change. | 不分项，也无法推出只有一项 |
+| 单独指出省时 | Saving time is a tangible benefit of the change. | 指出一项，仍可能另有好处 |
+| 预期省时又省钱 | The change should give you tangible benefits. | 可分项，不必有数字。原句本身未列出项目或确数，也未证明已经受益 |
+
+保持句型比较 The change should bring tangible benefit / a tangible benefit / tangible benefits. 让学习者先说明视角。tangible 说明能感受到，不能决定单复数。若题意只说“有好处”，接受符合语境的自然表达，另换明确意图补测。N32 对照 advice，能列出多条也要说 pieces of advice 或换合适的可数词。
+
+- N13 先用普通名词比较 Shops sell bikes. 和 The shop sold bikes yesterday. 一次只问一句是在讲经营范围还是成交事实。迁移到旅馆接待政策和昨晚的入住记录。
+- N36 独立产出，每轮只给一项意图。向同事评价培训总体有用，不列项目。换到通勤，单独指出免换乘这一点。再给租户写一句话，概括新窗户预计能隔音又保温，不列举、不报数。若绕开目标词，保留已展示的能力，另用新材料检验目标形式。
+- 换词对照 We had little success. / The launch was a success. / We celebrated our successes. 再看 We had difficulty logging in. / One difficulty was the missing code. / We ran into technical difficulties. 换成活动筹办，分别表达做某事费力和遇到几项障碍。不要把 have difficulty doing 机械改成 have a difficulty doing。
+- N82 阅读素材 The pilot should bring benefits. So far, only faster delivery has been confirmed. 分轮问已证实哪一项、预期总数能否确定，要求引用线索。N85 换成校园改造，已测得噪声下降，预计还能节电和降低维修费，按报告要求区分事实和预测。
+- 到期后换成排班调整，先无提示概括多项预期好处，另次到期换到培训评价，检查整体或单项表达。按实际答题记录视角和搭配，沿用原排程。示范、即时修复和考核不算延迟提取。
+
+## 无数词的类别表达
+
+**N13 · 先看说话目的。** “门口有客人”可能需要追问人数。“这里欢迎访客”说的是接待范围，可以直接写 We welcome visitors. 不必猜有多少人。先比较 Visitors are welcome here. 和 We welcome visitors.，再只换宾语的指称。
+
+| 情境 | 导师示范 | 换场景独立任务，每次只取一项 |
+| --- | --- | --- |
+| 禁止携带某类物品 | The library will prohibit visitors from bringing drinks into the study room. 访客和饮料都按类别说。只带一杯也在禁止范围内 | 给美术馆写一句完整的英文规定，禁止观众携带背包入馆 |
+| 许可 | This hotel allows pets. | 告诉乘客这条渡轮允许携带自行车 |
+| 一般要求 | Riders must wear helmets. 不能据此推出每人要戴多顶 | 告诉进实验室的人必须穿实验服 |
+| 日常习惯与特指 | I repair bikes. / I repair the bikes you leave here. | 用一句话介绍自己平时修相机。另轮改为刚修好顾客昨天送来的那批相机 |
+
+用同一个动词固定对照：Please bring a drink.（一份）/ Please bring two drinks.（两份）/ Please bring the drinks we ordered.（已点的那批）。再换成场馆禁令。若学习者用 You can't bring a drink in here. 或 Each rider must wear a helmet.，按语境接受。另换场景核实复数泛指。不要把禁令当成强制复数的句型。
+
+**N31、N33、N35 · 保持场景，改变计数单位。** 对照 We sell drinks. / We sell water. / We sell bottles of water.，再给出顾客点单的情境，对照 I'd like a drink. / I'd like two coffees.。drink 在这里本身就能数，coffee 在点单时可按份数。迁移到车站寄存处，分别介绍可寄存的物品（bags）、行李整体（luggage），再登记具体件数（two pieces of luggage）。不因中文都说“行李”就强制同一形式。
+
+**N13、N82 · 阅读与复习。** 将以下对照嵌入本级新短文，分轮引用相关原句。先读 “The museum does not allow cameras inside.” 判断一台相机是否也受限。再问规定能否证明当天有人带了相机。最后加入 “A visitor left two cameras at reception this morning.” 请找出能确定寄存数量的文字。只知道这次寄存了两台，全天总数仍未知。到期后改用运动场规定和现场记录，另换名词，不复用示范。以上材料均为备课示例。
+
 ## 单复数同形的证据阶梯
 
 **核心区别**　同形可数名词有单数和复数两种语法用法，表面拼写相同。不可数义通常不能直接用基数词数个体。固定复数名词即使指一件物品，也可能要求复数谓语。

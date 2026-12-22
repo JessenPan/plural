@@ -35,6 +35,7 @@
 
 - **D1**　Cambridge Dictionary · [aircraft](https://dictionary.cambridge.org/dictionary/english/aircraft)、[series](https://dictionary.cambridge.org/dictionary/english/series)、[species](https://dictionary.cambridge.org/dictionary/english/species)。均可计数，复数与单数同形。
 - **D2**　[fish](https://dictionary.cambridge.org/dictionary/english/fish)、[paper](https://dictionary.cambridge.org/dictionary/learner-english/paper)。核对可数与不可数义，fish 作可数名词有两种复数形式。避免把物种语境讲成强制改用 fishes。
+- **D4**　Cambridge [benefit](https://dictionary.cambridge.org/dictionary/learner-english/benefit)、[success](https://dictionary.cambridge.org/dictionary/english/success)、[difficulty](https://dictionary.cambridge.org/dictionary/learner-english/difficulty)。benefit 在“益处”义内就可整体说或分项说。另两词区分成功与成功的事、做事费力与具体难题。逐义核对搭配，不据可数与不可数标记推断所有句型都能直接互换。
 - **D3**　[analysis](https://dictionary.cambridge.org/dictionary/english/analysis)、[criterion](https://dictionary.cambridge.org/dictionary/english/criterion)、[data](https://dictionary.cambridge.org/dictionary/english/data)。记录复数拼写和 data 两种一致用法。
 
 ## 补充查词入口

@@ -2,7 +2,7 @@
 
 ## 当前状态
 
-- 更新日期为 2026-12-20（Asia/Shanghai）
+- 更新日期为 2026-12-22（Asia/Shanghai）
 - 当前级别为 Level 0 · 诊断定位。全程 Level 0–8，共 9 级
 - 当前任务为 Mission 1 · 从场景到句子
 - Mode 为 Setting。S1 已结束，未发生有效学习互动
@@ -14,15 +14,19 @@
 
 ## 学习设置
 
+2026-12-22 在 Setting 中补充 N13 不定复数、N36 整体与分项、N82 和 N85 预期与实证。均未测试，保留 D01 和原复习队列。
+
+2026-12-20 在 Setting 中补充 N13 无数词的泛指宾语、N35 计数单位对照和 N82 规定与事实的阅读迁移。均未测试，D01、XP 和复习队列不变。
+
 2026-12-19 在 Setting 中启用[晋级与间隔复习分开执行](LEVEL_SYSTEM.md#晋级与间隔复习)。Level 1–7 达到本级准出门槛后标记为 `promotion_ready`，可以当天连续晋级。已通过用法保留为 `durability_pending` 并按 Asia/Shanghai 自然日期进行 spaced review，毕业核齐延迟证据。保留 S1 的 D01，未发生学习互动。
 
 2026-12-19 在 Setting 中启用[声明答对规则](LEVEL_SYSTEM.md#证据怎样记)。两种口令及明确同义表达在 Study 回答当前题时按同题答对处理，保留后续复习。此次设置未作答。
 
 2026-12-19 在 Setting 中启用[日期型复习与同日去重](LEVEL_SYSTEM.md#间隔和防重复)。`due_date` 为排程权威字段，同一条复习在同一自然日最多进行一次正式 spaced review。即时修复不增加延迟事件，复习错误只缩短该用法间隔，不降低等级。
 
-2026-12-20 在 Setting 中启用[普通话背景对比教学](LEVEL_SYSTEM.md#普通话背景与错误解释)。课程仍以简单英语授课，在当前答案显示出可能的汉语迁移时，反馈可加入简短中文对比、英文最小对照和换语境修复题。语言迁移只作为待验证假设，不改变评分、晋级、复习日期或既有证据。此次设置未作答。
+2026-12-20 在 Setting 中启用[普通话背景对比教学](LEVEL_SYSTEM.md#普通话背景与错误解释)。课程仍以简单英语授课，在当前答案显示出可能的汉语迁移时，反馈用英语对比中英文表达思路，并提供英文最小对照和换语境修复题。语言迁移只作为待验证假设，不改变评分、晋级、复习日期或既有证据。此次设置未作答。
 
-The learner's first language is Mandarin. English is the default language, using simple English for instruction and practice. Use a brief Chinese contrast when the current answer provides evidence of a Mandarin-English difference, and return to English practice. Ask one question at a time with brief, direct feedback, and continue automatically while suitable work remains at the same level. A regular session lasts 10–15 minutes. Begin with diagnosis. Do not assume personal weaknesses.
+The learner's first language is Mandarin. In Study, explain everything in simple English, even after a mistake or “I don't know.” When relevant, compare how Mandarin and English express the same idea, using English throughout. Ask one question at a time with brief, direct feedback, and continue automatically while suitable work remains at the same level. A regular session lasts 10–15 minutes. Begin with diagnosis. Do not assume personal weaknesses.
 
 ## 诊断与当前会话
 
