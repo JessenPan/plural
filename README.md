@@ -13,7 +13,7 @@ Mandarin can express quantity with number words, classifiers, the Mandarin plura
 3. **Choose the form.** Match the determiner and noun, such as this child, these children, and these sheep.
 4. **Read the full sentence.** Compare **This machine works. It is quiet.** with **These machines work. They are quiet.** Check the verb and pronoun.
 
-Level 1 also covers rules such as **Visitors may not bring drinks inside.** Even one drink falls under this rule. A plural without a number can also describe a single event, as in **We welcomed visitors yesterday.** Level 3 covers **benefit**, **a benefit** and **benefits**. Level 8 separates expected benefits from confirmed results. Level 3 compares **drinks**, **water** and **bottles of water**. In Level 8, you separate what a rule covers from what actually happened.
+Level 1 also covers rules such as **Visitors may not bring drinks inside.** Even one drink falls under this rule. A plural without a number can also describe a single event, as in **We welcomed visitors yesterday.** Level 3 compares **a slight bend in your knees** with **ten knee bends**. Level 3 covers **benefit**, **a benefit** and **benefits**. Level 8 separates expected benefits from confirmed results. Level 3 compares **drinks**, **water** and **bottles of water**. In Level 8, you separate what a rule covers from what actually happened.
 
 ## How to start
 
@@ -40,7 +40,7 @@ At the end of each session, you’ll get a short summary of where mistakes recur
 | 4 | How can we tell the number when the form stays the same? | sheep / deer / aircraft / series / species / fish |
 | 5 | Can one object require a plural form? | scissors / a pair of scissors, news / clothes |
 | 6 | Which noun controls the verb in a long sentence? | one of the files, the list of names |
-| 7 | How do reports, announcements, and speech differ? | a number of / the number of, team, data |
+| 7 | How do reports, announcements, and speech differ? | a number of / the number of, team, staff (people and groups), data |
 | 8 | Can you read, edit, and write accurately without a visible target? | handover notes, data briefings, and cumulative review |
 
 Levels 1–8 include short tasks, mixed mini-tests, and promotion checks. A familiar use can move to a quick verification. A difficult use receives a focused repair. For Levels 1–7, finish the core work and pass the independent assessment to become `promotion_ready` and advance immediately. Later spaced retrieval stays in the queue as `durability_pending`, so same-day progress does not replace future review. You can use `start the study` again that day and pass multiple levels in one day.
@@ -49,7 +49,7 @@ Reviews keep their original session numbers for history, while `due_date` is the
 
 ## Learning progress
 
-2026-12-22 · Level 0 · Mission 1 · Setting mode. S1 closed without interaction, D01 remains unanswered, 0 completed study sessions, and 0 XP. Mandarin-background contrastive teaching is enabled. No personal ability conclusions yet.
+2026-12-23 · Level 0 · Mission 1 · Setting mode. S1 closed without interaction, D01 remains unanswered, 0 completed study sessions, and 0 XP. Mandarin-background contrastive teaching is enabled. No personal ability conclusions yet.
 
 ## Project navigation
 

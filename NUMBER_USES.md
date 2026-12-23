@@ -39,6 +39,15 @@
 | N75–N76 | 分析项目数和文体约定 | One analysis is ready. / Two analyses are ready. / The data show … / The data shows … | 指定期刊采用复数，或公司把 data 作为集合量。未指定时接受上下文一致的两者 |
 | N81–N86 | 信息不变，受众或体裁变了 | 从现场口头交接改成面向客户的短说明 | 隔次换行业，撤掉语法标签、选项和示范句 |
 
+## N36 · 姿势、动作次数与弯道
+
+> But if it causes discomfort, it’s fine to finish with a slight bend in your knees.
+
+- 示范。A slight bend describes how bent your knees are at the end. Knees tells us which parts of your body are bent. The two nouns can have different numbers.
+- 对照。Keep a slight bend in your knees. / Do ten knee bends. / The road has several sharp bends. 分别描述微屈的姿势、动作次数和不同弯道。三处 bend 都可数，原句用 a 表示单数。双膝也可以逐一描述，如 a slight bend in each knee。
+- 阅读时重引原句，单问能否确定做了几次动作。finish with 说明结束时的姿势，次数未知。
+- 独立表达时只给意图，请学员用英语提醒练习者在动作结束时双肘保持微屈。若用动词自然改写，认可表达，另测名词形式。复习到期后换用骑行路线中的多个急弯，不给具体数量。
+
 ## N36 · 同一种好处，怎样说
 
 中文“有好处”可以不交代是否逐项看。先固定事实，再换表达角度。导师分轮使用，Study 时只用简单英语。
@@ -105,3 +114,14 @@
 > A camera beside the lake recorded a deer just before dawn. At noon, a visitor sent us a photo from the north gate. The deer in that photo were standing beside a fence. We cannot tell whether the first animal was among them. Later, a farmer called about the sheep near the old barn. The sheep had moved before our team arrived. The farmer promised to send a clearer picture tomorrow. For now, we have left the sheep count blank in our report.
 
 按轮次取用。先引用 “The deer in that photo were standing beside a fence.” 问哪个词支持复数。下一轮引用 “The sheep had moved before our team arrived.” 问能否确认羊的数量。最后单独给出新事实“农场主确认只有一只羊”，要求改写一句让读者知道是单数。were 只说明多只，had moved 不标数，写作允许 one sheep 或清楚的单数谓语。材料已被提前看过时，换新材料再作独立考核。
+
+## Staff
+
+N74 联动 N41、N52。以下材料按轮选用，每轮只发送一个问题。示范和已见原句不计独立证据。
+
+- 阅读。已知前台提供地图。引用 “Staff hand one out whenever a visitor asks.” 问 “Which word shows that the writer treats staff as plural?” 教师核对 hand。另轮问 “Can you tell exactly how many people work there?” 谓语不能证明具体人数，one 指地图。
+- 视角。比较 “The staff is reviewing its policy.” 和 “The staff are putting on their coats.” 前者把团队看作整体，后者突出个人，常见于英式英语。面向美式读者也可写 “The staff members are putting on their coats.” 接受符合语境的地区变体。
+- 计数。逐轮把一名员工改成两名。教师参考 one staff member / one member of staff → two staff members / two members of staff / two staff（常见于英式英语）。a staff of ten 指一支十人团队。另读 “The staffs of the two schools met on Friday.” 问 “What does the plural tell you about the groups?” 分别指两校的员工群体，不提供人数。只要求识别此用法。
+- 对比。分别把 “Two sheep are outside.”、“Two police officers are outside.” 和 “Two staff members are outside.” 改为只有一个的场景。检查 one sheep、one police officer、one staff member 和 is。再比较无数词的 The police are… 与 The staff is/are…，区分通常用复数的 police 和可切换视角的 staff。
+- 独立表达。只发 “You run a museum. Two people work at the front desk today. Write one sentence for visitors saying who can help them there and how many people are available.” 自然改写按实际表现记证，未用目标词时另换场景检查。
+- 到期复习。按现有间隔规则，首次到期用机场交接说明一名员工留守，另一次到期用两家剧院联合排练的通知区分团队数和人数。若曾混淆回指，再给无数词的新场景检查谓语和代词。只复习已学且到期的项目。

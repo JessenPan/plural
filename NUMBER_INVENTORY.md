@@ -21,7 +21,7 @@
 | N33 | 单位词 | one piece of advice / two pieces of advice，a bottle of water / bottles of water，随单位改变动词 | G5 A1 |
 | N34 | 数量词搭配 | how many / how much、many / much、a few / a little、few / little、some / any，区分零星与不足的语气 | G2 G5 G9 |
 | N35 | 同一名词不同指称 | paper / a paper，coffee / two coffees。说明材料、出版物、饮品、份数之间的转换。对照 a drink / drinks 与 water / bottles of water，区分可数饮品泛指、物质和容器 | G5 D2 |
-| N36 | 抽象与事件 | experience / experiences，time / three times。区别经验与经历、时间与次数。单列同一概念的整体与分项表达，辨别 benefit / a benefit / benefits，能无数词表达多项预期结果，再换词判断搭配 | G5 D4 |
+| N36 | 抽象与事件 | experience / experiences，time / three times。区别经验与经历、时间与次数。单列同一概念的整体与分项表达，辨别 benefit / a benefit / benefits，能无数词表达多项预期结果，再换词判断搭配。区分 a slight bend in your knees 与 repeated knee bends，分别判断姿势、身体部位和动作次数 | G5 D4 |
 | N41 | 同形动物名词 | a sheep / six sheep，one deer / several deer。能双向改写整句并解释为什么可以直数 | G3 A1 |
 | N42 | 同形交通工具 | one aircraft / two aircraft，在无数词时分别用限定词、动词推断 | D1 G2 |
 | N43 | 末尾已有 s 的同形词 | this series / these series，a species / several species。分清系列数与集数、物种数与个体数 | D1 |
@@ -43,7 +43,7 @@
 | N71 | 个体数量与总量 | A number of orders are late. / The number of orders is rising. 能改写为 several 和 the total | A5 |
 | N72 | 金额与数词 | Ten dollars is enough. / Ten coins are missing. 对照 zero dollars、one dollar、1.5 dollars 和 two hundred / hundreds of | A3 G8 G10 |
 | N73 | 复合结构 | bus stops、mothers-in-law、a five-day trip / five days，标出哪个词负责计数 | G7 |
-| N74 | 群体与成员 | team、family、committee，选整体或成员视角，按英美语境保持谓语与回指自然 | G6 A3 |
+| N74 | 群体与成员 | team、family、committee、staff，按整体或成员视角及地区选择谓语与回指。区分一人、多人和多组员工，识别 staffs，联动 N41、N52 | G6 A3 G10 |
 | N75 | 专业词形 | analysis/analyses、criterion/criteria、phenomenon/phenomena、crisis/crises，能在报告中双向转换 | G3 D3 |
 | N76 | 数据写作 | data is / data are 按给定文体选用，改写为 a data set / two data sets 消除歧义 | D3 A1 |
 | N81 | 从语境补足数量 | 中文意图或英文场景均能写出准确的英文，信息不足时保留歧义或澄清 | R1 R2 N11 N45 |

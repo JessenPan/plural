@@ -55,3 +55,7 @@
 ## 使用边界
 
 有争议的答案先查完整词义、语境和目标地区。英式群体名词的两种视角参见 G6，美式编辑默认参见 A3。不能凭一个词尾、一个孤立例句或偏好的写法判错。新增例外时先记录出处、义项和限制，再放进相应练习。清单覆盖本课明确列出的用法，未对英语全部词汇量、语料占比或 CEFR 等级作等值承诺。
+
+### G10 · staff 的计数范围
+
+[Cambridge English Grammar Today](https://dictionary.cambridge.org/us/grammar/british-grammar/countability-staff) 的用法指导适用于数员工人数。单人用 a member of staff 或 a staff member，多人可用数词加 staff。[香港城市大学语言中心](https://www.lc.cityu.edu.hk/ELSS/Resource/Commonly%20Misused%20Words%20%28Staff%29/) 另列多个独立员工群体的 staffs。此义只要求识别，也接受明确表达各组的改写。谓语与回指参照 G6、A3。
